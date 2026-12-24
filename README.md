@@ -58,7 +58,7 @@ belajarpas/
 ### 1. Clone Repository
 
 ```bash
-git clone <URL_REPOSITORY>
+git clone https://github.com/Erkayes935/belajarpas
 ```
 
 ### 2. Masuk ke Folder Proyek
