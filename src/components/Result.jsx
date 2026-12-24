@@ -58,7 +58,18 @@ function Result({ answers, userData, onRestart }) {
 
       <h2>Hai, {userData.name}!</h2>
 
-      <h1>{resultTitle}</h1>
+      <div className="result-summary">
+        <span>GAYA BELAJAR DOMINANMU</span>
+
+        <div className="result-title-wrapper">
+          <div className="result-confetti" aria-hidden="true">
+            {Array.from({ length: 14 }, (_, index) => (
+              <span key={index} />
+            ))}
+          </div>
+          <h1>{resultTitle}</h1>
+        </div>
+      </div>
 
       <p>
         {isBalanced
