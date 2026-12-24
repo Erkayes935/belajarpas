@@ -2,25 +2,25 @@ const learningStyles = {
   visual: {
     name: "Visual",
     tip: [
-      "Gunakan mind map atau diagram untuk merangkum materi.",
-      "Buat catatan dengan warna atau penanda berbeda.",
-      "Manfaatkan gambar dan infografis saat mempelajari topik baru.",
+      "Buat peta konsep untuk menghubungkan materi yang saling berkaitan.",
+      "Gunakan tabel perbandingan untuk memahami konsep yang mirip.",
+      "Ubah materi panjang menjadi diagram atau infografis sederhana.",
     ],
   },
   auditory: {
     name: "Auditori",
     tip: [
-      "Coba diskusikan materi bersama teman.",
-      "Dengarkan penjelasan atau rekaman materi.",
-      "Biasakan menjelaskan kembali materi dengan suara.",
+      "Coba teknik teach-back dengan menjelaskan kembali materi menggunakan bahasamu sendiri.",
+      "Rekam penjelasan singkat, lalu dengarkan kembali untuk mengevaluasi pemahaman.",
+      "Diskusikan materi dengan teman menggunakan pertanyaan terbuka.",
     ],
   },
   kinesthetic: {
     name: "Kinestetik",
     tip: [
-      "Belajar melalui latihan dan praktik langsung.",
-      "Coba eksperimen atau proyek sederhana.",
-      "Bagi materi menjadi aktivitas kecil yang bisa kamu kerjakan.",
+      "Terapkan materi melalui latihan soal atau simulasi kasus.",
+      "Buat proyek kecil untuk menguji pemahaman secara langsung.",
+      "Pecah materi menjadi sesi belajar singkat yang diselingi aktivitas praktik.",
     ],
   },
 };
